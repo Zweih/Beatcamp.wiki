@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Zweih/blandcamp/master/repo-data/schema-mockup.png)
